@@ -1,0 +1,6 @@
+* -text
+/tests export-ignore
+/tools export-ignore
+/simhub export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net48</TargetFramework><LangVersion>latest</LangVersion><UseWPF>true</UseWPF></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ShipsMindHaptics"><HintPath>..\..\simhub\bin\Release\net48\ShipsMindHaptics.dll</HintPath></Reference>
+    <Reference Include="NAudio.Core"><HintPath>C:\Program Files (x86)\SimHub\NAudio.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SimHub.Plugins"><HintPath>C:\Program Files (x86)\SimHub\SimHub.Plugins.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

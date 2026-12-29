@@ -1,0 +1,21 @@
+# private or only for this PC
+data/
+captains-log.md
+*.log
+config.local.ini
+local.bat
+# downloaded by Install.bat
+python/
+models/
+# built or temporary
+dist/
+__pycache__/
+bin/
+obj/
+*.tmp
+# developer helpers that need extra tools
+tools/pylib/
+tools/ctx.py
+tools/offsets.py
+tools/probe.py
+tools/sedis.py
